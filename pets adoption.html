@@ -1,0 +1,184 @@
+
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Paws - Pet Adoption</title>
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f9f9f9;
+    }
+
+    header {
+      background-color: #ff8c42;
+      color: white;
+      padding: 15px 0;
+      text-align: center;
+    }
+
+    nav a {
+      color: white;
+      margin: 0 15px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .hero {
+      background-image: url('https://cdn.pixabay.com/photo/2017/09/25/13/12/dog-2785074_1280.jpg');
+      background-size: cover;
+      background-position: center;
+      color: white;
+      text-align: center;
+      padding: 120px 20px;
+    }
+
+    .hero h1 {
+      font-size: 3em;
+      margin-bottom: 10px;
+    }
+
+    .hero p {
+      font-size: 1.2em;
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    .pets {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .pet-card {
+      background-color: white;
+      border-radius: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      width: 250px;
+      padding: 15px;
+      transition: 0.3s;
+    }
+
+    .pet-card:hover {
+      transform: scale(1.05);
+    }
+
+    .pet-card img {
+      width: 100%;
+      border-radius: 15px;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    form {
+      max-width: 400px;
+      margin: 0 auto;
+      text-align: left;
+    }
+
+    form input, form textarea, form select {
+      width: 100%;
+      padding: 10px;
+      margin: 10px 0;
+      border-radius: 8px;
+      border: 1px solid #ccc;
+    }
+
+    form button {
+      background-color: #ff8c42;
+      color: white;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+    }
+
+    footer {
+      background-color: #333;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🐾 Happy Paws</h1>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#adopt">Adopt</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero" id="home">
+    <h1>Find Your New Best Friend</h1>
+    <p>Adopt, don't shop! Give a loving home to a furry friend today.</p>
+  </section>
+
+  <section id="about">
+    <h2>About Us</h2>
+    <p>Happy Paws helps connect loving families with pets in need of a forever home.</p>
+  </section>
+
+  <section id="adopt">
+    <h2>Available Pets for Adoption</h2>
+    <div class="pets">
+      <div class="pet-card">
+        <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRqbuOAkC-j3CtYa_SlaVseEvbOvkoklfikFCwAp9P-4kfLDZXw3dUJem4Yv3Q5GfkkJJo&usqp=CAU alt="Tommy">
+        <h3>Tommy</h3>
+        <p>Golden Retriever, 2 years old</p>
+    </div>
+    <div class="pet-card">
+        <img src="https://cdn.pixabay.com/photo/2017/11/09/21/41/cat-2934720_1280.jpg" alt="Misty">
+        <h3>Misty</h3>
+        <p>Persian Cat, 1 year old</p>
+    </div>
+    <div class="pet-card">
+        <img src=https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5v8vz1Ab89hpZkM6pqKsWb03_GZvI-4JIitOpI_u2GEX_o9ez1YyRtZ_byNFsyNTR_Q4&usqp=CAU alt="Rocky">
+        <h3>Rocky</h3>
+        <p>Indie Pup, 6 months old</p>
+    </div>
+</div>
+</section>
+        
+
+  <section id="contact">
+    <h2>Adopt a Pet</h2>
+    <form>
+      <label for="name">Your Name:</label>
+      <input type="text" id="name" placeholder="Enter your name" required>
+
+      <label for="email">Email:</label>
+      <input type="email" id="email" placeholder="Enter your email" required>
+
+      <label for="pet">Choose Pet:</label>
+      <select id="pet">
+        <option>Tommy</option>
+        <option>Misty</option>
+        <option>Rocky</option>
+      </select>
+
+      <label for="message">Why do you want to adopt?</label>
+      <textarea id="message" rows="3" placeholder="Write here..."></textarea>
+
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Happy Paws | Made with ❤ by Suchitra Rathod</p>
+  </footer>
+
+</body>
+</html>
